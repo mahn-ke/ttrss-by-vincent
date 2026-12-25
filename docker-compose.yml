@@ -3,7 +3,7 @@ version: '3'
 
 services:
   init-volume:
-    image: ghcr.io/mahn-ke/ttrss-by-vincent/plugins:latest@sha256:c0466c9ae1cd0eee0f4fec59cbf04c0a2df01f36c5d6b980bc9a30eaf3c56ad5
+    image: ghcr.io/mahn-ke/ttrss-by-vincent/plugins:latest@sha256:7987ee9c2ba6c44c622661adbe3f6c38810cabadaa4de9584480863f90cd6511
     volumes:
       - plugins-volume:/data
     entrypoint: ["sh", "-c", "cp -r /plugins.local/. /data/"]
